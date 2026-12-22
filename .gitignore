@@ -1,0 +1,23 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+*.iml
+local.properties
+
+# Подпись и секреты — никогда не публикуются
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# Локальные артефакты и скрипты для конкретного ПК
+dist/
+scripts/
+*.apk
+*.aab

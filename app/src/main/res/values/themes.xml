@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Melfor" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#131316</item>
+        <item name="android:statusBarColor">#131316</item>
+        <item name="android:navigationBarColor">#131316</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#5B8CFF</item>
+    </style>
+</resources>
